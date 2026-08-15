@@ -1,16 +1,81 @@
-## Hi there 👋
+# Hi, I'm Excel Saju 👋
 
-<!--
-**excel-saju/excel-saju** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Computer Science (AI & ML) Student
 
-Here are some ideas to get you started:
+I'm an Integrated M.Sc. Computer Science (AI & ML) student interested in building practical solutions using Artificial Intelligence and Machine Learning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working on projects involving **Machine Learning, Deep Learning, Computer Vision, and Python**.
+
+---
+
+## 🧠 About Me
+
+- 🎓 Computer Science (AI & ML) Student
+- 💻 Interested in Artificial Intelligence & Machine Learning
+- 👁️ Interested in Computer Vision and Deep Learning
+- 🐍 Primarily working with Python
+- 🔨 Building practical AI/ML projects
+- 📚 Continuously learning and improving my technical skills
+
+---
+
+## 🛠️ Technologies & Tools
+
+### Programming
+- Python
+- SQL
+- C
+
+### AI / Machine Learning
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- TensorFlow / Keras
+- Scikit-learn
+- OpenCV
+- NumPy
+- Pandas
+
+### Development
+- Git
+- GitHub
+- Streamlit
+- VS Code
+
+---
+
+## 🚀 Featured Project
+
+### 🔐 Dorsal Hand Vein Authentication
+
+A biometric authentication system using deep learning and machine learning to recognize individuals through dorsal hand vein patterns.
+
+**Technologies:** Python • TensorFlow/Keras • VGG16 • OpenCV • Scikit-learn • SVM • Streamlit
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced Python
+- Machine Learning
+- Deep Learning
+- Computer Vision
+- Data Structures & Algorithms
+- Git & GitHub
+
+---
+
+## 🎯 Career Goal
+
+To become a skilled AI/ML professional by building real-world projects, strengthening my problem-solving abilities, and continuously learning new technologies.
+
+---
+
+## 📫 Connect With Me
+
+- 💼 LinkedIn — Coming soon
+- 🧪 Kaggle — Coming soon
+
+---
+
+⭐ Thanks for visiting my profile!
